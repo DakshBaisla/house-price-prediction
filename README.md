@@ -17,7 +17,7 @@ house_price_app/
 
 ---
 
-## 🚀 Step-by-Step Setup (VS Code)
+## 🚀 Step-by-Step Setup
 
 ### Step 1 – Open the folder in VS Code
 ```
